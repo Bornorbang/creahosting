@@ -21,7 +21,7 @@ The project can be imported into Vercel from its GitHub repository.
 
 Set `NEXT_PUBLIC_SITE_URL` to the final public origin (for example, `https://www.example.com`) in Vercel before building. This enables absolute sitemap URLs and the sitemap reference in `robots.txt`. Without it, the sitemap is empty because the final domain has not been confirmed.
 
-The enquiry form currently displays a demo confirmation; it does not send or store messages. Connect a delivery service before using it for real enquiries. Domain enquiries do not check live availability. Prices, specific service commitments, company details, and legal policies should be confirmed before publication.
+The enquiry form sends messages using SMTP. Set SMTP_HOST, SMTP_USER and SMTP_PASSWORD as server-side environment variables locally and in Vercel. The password must never be committed. Domain enquiries do not check live availability. Prices, specific service commitments, company details, and legal policies should be confirmed before publication.
 
 ## Image credits
 
